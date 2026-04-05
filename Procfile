@@ -1,0 +1,1 @@
+web: cd studiosite && gunicorn studiosite.wsgi:application --bind 0.0.0.0:$PORT
